@@ -1,0 +1,82 @@
+# X-Ray Medical Report Generation - Configuration File
+
+# Model Configuration
+model:
+  eva:
+    model_name: eva_x_small
+    pretrained_path: ./models/eva-x/eva_x_small_patch16.pth
+  
+  llm:
+    model_name: meta-llama/Llama-3.2-3B-Instruct
+    use_lora: true
+    lora_config:
+      r: 16
+      lora_alpha: 32
+      lora_dropout: 0.1
+      target_modules:
+        - q_proj
+        - k_proj
+        - v_proj
+        - o_proj
+  
+  projector:
+    num_layers: 2
+    dropout: 0.1
+
+# Data Configuration
+data:
+  train_csv: ./data/mimic_cxr_aug_train.csv
+  val_csv: ./data/mimic_cxr_aug_validate.csv
+  test_csv: ./data/mimic_cxr_aug_validate.csv
+  image_root_dir: ./data/official_data_iccv_final/
+  
+  image_size: 224
+  max_text_length: 512
+  
+  augmentation:
+    horizontal_flip_prob: 0.5
+    rotation_degrees: 10
+    brightness: 0.2
+    contrast: 0.2
+
+# Training Configuration
+training:
+  batch_size: 4
+  num_epochs: 10
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  gradient_clip_norm: 1.0
+  
+  use_amp: false
+  
+  save_every: 2
+  save_dir: ./checkpoints
+  save_best_only: false
+  
+  log_every: 10
+  use_wandb: false
+  wandb_project: xray-report-generation
+
+# Inference Configuration
+inference:
+  temperature: 0.7
+  top_p: 0.9
+  max_new_tokens: 512
+  do_sample: true
+  prompt_template: "Generate a detailed medical report for this chest X-ray:"
+
+# Evaluation Configuration
+evaluation:
+  metrics:
+    - rouge1
+    - rouge2
+    - rougeL
+    - bleu
+  batch_size: 4
+
+# Hardware Configuration
+hardware:
+  num_workers: 0
+  pin_memory: true
+  device: cuda

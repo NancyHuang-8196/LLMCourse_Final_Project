@@ -1,0 +1,125 @@
+{
+  "timestamp": "2025-12-18T17:34:13.713026",
+  "checkpoint": "./checkpoints/best_model.pt",
+  "epoch": 9,
+  "best_val_loss": 0.4403682463471928,
+  "num_samples": 496,
+  "metrics": {
+    "rouge1": {
+      "mean": 0.30754378525950243,
+      "std": 0.15436257421970367,
+      "min": 0.011330472103004292,
+      "max": 0.7887323943661972
+    },
+    "rouge2": {
+      "mean": 0.12795546094427515,
+      "std": 0.09994020313024521,
+      "min": 0.0,
+      "max": 0.6352941176470589
+    },
+    "rougeL": {
+      "mean": 0.21407694526370794,
+      "std": 0.12281517684459686,
+      "min": 0.009957081545064379,
+      "max": 0.704225352112676
+    },
+    "bleu": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "sample_outputs": [
+    {
+      "sample_id": 1,
+      "reference": "['Findings:  Impression: Compared to chest radiographs since ___, most recently ___.  Large right and moderate left pleural effusions and severe bibasilar atelectasis are unchanged.  Cardiac silhouette is obscured.  No pneumothorax.  Pulmonary edema is mild, obscured radiographically by overlying abnormalities.', 'Findings: No evidence of consolidation to suggest pneumonia is seen.  There is some retrocardiac atelectasis.  A small left pleural effusion may be present.  No pneumothorax is seen.  No pulmonary edema.  A right granuloma is unchanged.  The heart is mildly enlarged, unchanged.  There is tortuosity of the aorta. Impression: ', 'Findings: There are moderate bilateral pleural effusions with overlying atelectasis, underlying consolidation not excluded.  Mild prominence of the interstitial markings suggests mild pulmonary edema.  The cardiac silhouette is mildly enlarged.  The mediastinal contours are unremarkable.  There is no evidence of pneumothorax. Impression: Bilateral pleural effusions, cardiomegaly and mild edema suggest fluid overload, however, given the clinical history, underlying consolidation due to pneumonia cannot be excluded at the lung bases.', 'Findings: Moderate to large bilateral pleural effusions are again seen, likely right greater than left.  There is suspected superimposed pulmonary edema may have slightly improved since prior although detailed evaluation is limited given layering pleural effusions.  Vasculature appears less engorged.  Cardiac silhouette cannot be assessed. Impression: Mild to large bilateral, right greater than left pleural effusions.   Degree of pulmonary edema may have slightly improved since prior exam although detailed evaluation is limited.', 'Findings: Heart size is difficult to assess given the presence of moderate to large bilateral pleural effusions, but appears at least moderately enlarged.  The mediastinal contours are grossly unremarkable.  Perihilar haziness with vascular indistinctness and diffuse alveolar opacities are compatible with moderate pulmonary edema.  Bibasilar compressive atelectasis is demonstrated.  No pneumothorax is seen.  Moderate multilevel degenerative changes are noted in the thoracic spine. Impression: Moderate pulmonary edema with moderate to large bilateral pleural effusions and bibasilar atelectasis.', 'Findings: The bilateral pleural effusions, lower lobe volume loss, and dense lower lobe opacity compatible with a combination of volume loss/infiltrate/effusion.  The heart continues to be moderately enlarged.  There is mild vascular redistribution. Impression: CHF, slightly worse than on the prior study.', 'Findings: Frontal and lateral views of the chest.  Size of the bilateral effusions, left greater than right has slightly decreased in size since prior exam.  There is less pulmonary vascular congestion on the current exam as well.   Cardiac silhouette which appears enlarged, is unchanged.  No acute osseous abnormality is detected. Impression: Persistent small bilateral effusions, larger on the left which have decreased in size.  Decreased pulmonary vascular congestion.  No evidence of superimposed acute cardiopulmonary process.', 'Findings: There is a moderate-sized left pleural effusion which is increased in size from the prior exam in ___.  There is no right pleural effusion.  The lungs are clear without pulmonary edema, consolidation, or pneumothorax.  A small calcified granuloma in the right mid-to-lower lung zone is unchanged from prior exams.  The cardiac size is mildly enlarged, unchanged from prior exams.  Mediastinal contours are normal.  The aorta is tortuous with mild calcifications.  Degenerative changes of the lower thoracic and upper lumbar spine are unchanged. Impression: 1.  Enlarging moderate left pleural effusion. 2.  Stable right calcified granuloma. 3.  Stable mild cardiomegaly.']",
+      "generated": "There is an area of consolidation in the right lower lung.  The right lung is otherwise clear.  There is no pleural effusion or pneumothorax.  The cardiomediastinal silhouette is normal. Impression: Right lower lung consolidation.  If there is concern for pneumonia, repeat chest x-ray in 4 weeks after treatment of any area of consolidation in the right lower lung is recommended.  RECOMMENDATION(S):  Repeat chest x-ray in 4 weeks after treatment of any area of consolidation in the right lower lung is recommended.', 'Findings:  Impression: In comparison with the study of ___, there is little change.  There is a right IJ catheter that extends to the mid portion of the SVC.  No evidence of acute pneumonia, vascular congestion, or pleural effusion.  No pneumothorax.']",
+      "rouge1": 0.2569659442724458,
+      "rouge2": 0.07142857142857142,
+      "rougeL": 0.13312693498452013,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 2,
+      "reference": "['Findings:  Impression: ', 'Findings: Low lung volumes, no pleural effusions.  No parenchymal abnormality, in particular no evidence of pneumonia.  Borderline size of the cardiac silhouette without pulmonary edema.  No hilar or mediastinal abnormalities. Impression: ']",
+      "generated": "A right internal jugular central venous catheter is seen with its tip in the lower SVC.  There is no focal consolidation, pleural effusion, or pneumothorax.  There is no evidence of pulmonary edema.  The cardiomediastinal silhouette is within normal limits.  No displaced fracture is seen. Impression: Right internal jugular central venous catheter with its tip in the lower SVC.', 'Findings:  Impression: In comparison with the study of ___, there is little change and no evidence of acute cardiopulmonary disease.  No pneumonia, vascular congestion, or pleural effusion.  No evidence of free intraperitoneal gas.', 'Findings:  Impression: No evidence of acute cardiopulmonary abnormalities.', 'Findings:  Impression: No acute cardiopulmonary pathology.']",
+      "rouge1": 0.3065693430656934,
+      "rouge2": 0.08888888888888889,
+      "rougeL": 0.1897810218978102,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 3,
+      "reference": "['Findings: No previous images.  There are relatively low lung volumes which may accentuate the prominent transverse diameter of the heart.  No evidence of vascular congestion or pleural effusion.  No convincing evidence of acute pneumonia, though there are some atelectatic changes at the left base. Impression: ']",
+      "generated": "The lungs are well expanded and clear.  The cardiomediastinal silhouette, hilar contours, and pleural surfaces are normal.  There is no pleural effusion or pneumothorax.  There is no free air under the diaphragm. Impression: No acute cardiopulmonary process.']",
+      "rouge1": 0.3902439024390244,
+      "rouge2": 0.024999999999999998,
+      "rougeL": 0.1951219512195122,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 4,
+      "reference": "['Findings: As compared to the previous radiograph, there is no relevant change.  Normal lung volumes.  Normal size of the cardiac silhouette.  Normal hilar and mediastinal structures.  Minimal scarring at the lateral aspects of the right lung.  No lung nodules or masses suggesting metastatic disease.  No pleural effusions.  No diffuse or focal lung parenchymal disease. Impression: ', 'Findings:  Impression: Heart size is normal. Aorta is tortuous. Lungs are clear. There is no pleural effusion or pneumothorax.', 'Findings: Heart size is normal. Aorta is tortuous.  Decrease in lung volume.  However, the Lungs are clear. There is no pleural effusion or pneumothorax. Impression: No evidence of metastatic disease in the thorax, within the limitations of chsst radiograph.', 'Findings:  Impression: In comparison with the study of ___, there is little change and no evidence of acute cardiopulmonary disease.  No pneumonia, vascular congestion, or pleural effusion. Specifically, at the limits of plain radiography, there is no evidence of pulmonary or skeletal metastasis.']",
+      "generated": "The lungs are well expanded and clear.  There is no focal consolidation, pleural effusion, or pneumothorax.  The heart is normal in size with normal cardiomediastinal contours. Impression: No acute intrathoracic process.']",
+      "rouge1": 0.2580645161290323,
+      "rouge2": 0.10869565217391304,
+      "rougeL": 0.19354838709677422,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 5,
+      "reference": "['Findings: Mild pulmonary vascular congestion with mild to moderate interstitial pulmonary edema are new compared with the prior study.  Mild cardiomegaly has increased compared with the immediate prior study.  There is no pleural effusion, pneumothorax, or focal consolidation.  The cardiomediastinal contour is stable The osseous structures and upper abdomen are unremarkable. Impression: New mild pulmonary vascular congestion with mild to moderate interstitial pulmonary edema and increased mild cardiomegaly.  No focal consolidation.']",
+      "generated": "The lungs are well expanded and clear.  There is no pleural effusion or pneumothorax.  The heart size is normal.  The mediastinal contours are normal.  There is no free air beneath the right hemidiaphragm. Impression: Normal chest radiograph.']",
+      "rouge1": 0.3333333333333333,
+      "rouge2": 0.07547169811320754,
+      "rougeL": 0.2222222222222222,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 6,
+      "reference": "['Findings: Lungs are clear without consolidation, effusion, or pneumothorax.  The cardiomediastinal silhouette is within normal limits.  No displaced fractures. Impression: No acute cardiopulmonary process.']",
+      "generated": "A 2.2 cm nodule in the left mid lung is not significantly changed from ___.  No consolidation, pleural effusion, or pneumothorax.  The heart is normal in size.  The mediastinum is not widened.  There is no pulmonary edema. Impression: 2.2 cm nodule in the left mid lung is not significantly changed from ___.  No consolidation, pleural effusion, or pneumothorax.', 'Findings:  Impression: No evidence of pneumonia.']",
+      "rouge1": 0.2727272727272727,
+      "rouge2": 0.09302325581395347,
+      "rougeL": 0.25,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 7,
+      "reference": "['Findings:  Impression: Comparison to ___.  No relevant change.  Minimally increased atelectasis at the left lung bases.  Unchanged known elevation of the left hemidiaphragm and moderate cardiomegaly as well as signs of generalized fluid overload.  No new focal parenchymal opacities.  No evidence of pneumonia on the frontal and lateral radiograph.', 'Findings: The left hemidiaphragm is elevated.  Cardiomegaly is stable.  There is bibasilar atelectasis.  No pleural effusion or pneumothorax is seen. The left-sided port terminates at the distal SVC. Impression: No evidence of pneumonia.  No acute cardiopulmonary process.', 'Findings: to suggest acute chest syndrome or pneumonia and the cardiovascular findings could be chronic, but we have no priors studies with which to compare.  A left central venous infusion pump catheter ends close to the superior cavoatrial junction. Impression: Moderate cardiomegaly is accompanied by pulmonary and mediastinal vascular engorgement but no pulmonary edema or consolidation.  Elevation of the left lung base posteriorly reflects scarring or linear atelectasis.  There no findings to suggest acute chest syndrome or pneumonia and the cardiovascular findings could be chronic, but we have no priors studies with which to compare.  A left central venous infusion pump catheter ends close to the superior cavoatrial junction.']",
+      "generated": "The lungs are well expanded and clear.  There is no focal consolidation, effusion, or pneumothorax.  Cardiac and mediastinal contours are normal.  No displaced rib fracture is seen. Impression: No acute cardiopulmonary process.']",
+      "rouge1": 0.19383259911894274,
+      "rouge2": 0.08,
+      "rougeL": 0.14977973568281935,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 8,
+      "reference": "['Findings:  Impression: Cardiomegaly is severe, unchanged.  Pacemaker leads are unchanged.  There is interval progression of vascular congestion and interstitial pulmonary edema.  No pneumothorax.  No atelectasis.  Subcutaneous air within the left chest wall is minimal.', 'Findings: Lungs are fully expanded and clear. No pleural abnormalities.  Severe cardiomegaly and cardiomediastinal hilar silhouettes are unchanged.  Pacemaker and ICD leads are unchanged in position.  No evidence of displaced rib fracture. Impression: No evidence of rib fracture.  Pacemaker and ICD leads are unchanged in position.', 'Findings:  Impression: Comparison to ___.  The pacemaker leads are in correct position.  No complications, notably no pneumothorax.  Stable moderate cardiomegaly.  Stable mild elongation of the descending aorta and minimal retrocardiac atelectasis.  No pneumothorax.  No larger pleural effusions.', 'Findings:  Impression: Compared to chest radiographs since ___, most recently ___ and postoperative radiographs ___.  Since ___, pulmonary vascular congestion has improved, mild pulmonary edema has resolved, but severe cardiomegaly is stable.  Pleural effusions are small if any.  No pneumothorax.  3 transvenous atrioventricular pacer leads, at least 2 of which are or found are unchanged in their respective positions since ___.  2 new epicardial leads project over the left heart border.  New left pleural thickening partially hidden by the new left pectoral generator is a probably a small amount of bleeding associated with lead placement.  There is no mediastinal widening or pneumothorax.  Lungs are low in volume but clear of any focal abnormality.', 'Findings: PA and lateral views of the chest provided.   Left chest wall AICD is again seen with leads extending into the right atrium and right ventricle.  The heart is moderately enlarged.  Hila appearing or urged.  There is no overt pulmonary edema.  No large effusion or pneumothorax.  No focal consolidation concerning for pneumonia.  The mediastinal contour is stable.  Bony structures are intact.  No free air below the right hemidiaphragm seen. Impression: Moderate cardiomegaly with pulmonary vascular congestion.', 'Findings:  Impression: In comparison with the study of ___, there appears to be a new pacer generator in place with what appear to be epicardial leads in the region of the left ventricle.  No evidence of post procedure pneumothorax. There are lower lung volumes that may be accentuating the pulmonary vascularity.']",
+      "generated": "The lungs are clear without focal consolidation.  No pleural effusion or pneumothorax is seen. The cardiac and mediastinal silhouettes are unremarkable. Impression: No acute cardiopulmonary process.']",
+      "rouge1": 0.10638297872340426,
+      "rouge2": 0.0427807486631016,
+      "rougeL": 0.09042553191489362,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 9,
+      "reference": "['Findings: Subtle patchy opacity along the left heart border on the frontal view, not substantiated on the lateral view, may be due to atelectasis/ scarring or epicardial fat pad, less likely consolidation. No focal consolidation seen elsewhere. There is no pleural effusion or pneumothorax. Cardiac and mediastinal silhouettes are stable. Hilar contours are stable. No overt pulmonary edema is seen. Chronic changes at the right acromioclavicular joint are not well assessed. Impression: Subtle patchy opacity along the left heart border on the frontal view, not substantiated on the lateral view, may be due to atelectasis/ scarring or epicardial fat pad, less likely consolidation.', 'Findings:  Impression: No relevant change as compared to the previous image.  Moderate cardiomegaly. Mild central enlargement of the pulmonary arteries. No pleural effusions. No parenchymal opacities. No pneumothorax.', 'Findings:  Impression: As compared to the previous radiograph, no relevant change is seen. Moderate cardiomegaly. Mild tortuosity of the descending aorta.  No pleural effusions. No pneumonia, no pulmonary edema.']",
+      "generated": "The lungs are clear.  Cardiomediastinal silhouette is within normal limits.  No acute osseous abnormalities. Impression: No acute cardiopulmonary process.']",
+      "rouge1": 0.07821229050279328,
+      "rouge2": 0.011299435028248588,
+      "rougeL": 0.0670391061452514,
+      "bleu": 0.0
+    },
+    {
+      "sample_id": 10,
+      "reference": "['Findings: AP upright and lateral views of the chest provided.  There is no focal consolidation, effusion, or pneumothorax. The cardiomediastinal silhouette is normal. Imaged osseous structures are intact.  No free air below the right hemidiaphragm is seen. Impression: No acute intrathoracic process.']",
+      "generated": "A 2.1 cm round opacity in the left lower lobe is concerning for pneumonia.  The right lung is clear.  The cardiac and mediastinal silhouettes are unremarkable.  No pleural effusion or pneumothorax. Impression: 2.1 cm opacity in the left lower lobe concerning for pneumonia.  Findings were discussed with Dr. ___ by Dr. ___ at 12:15 on ___, 10 minutes after discovery of the findings.', 'Findings:  Impression: As compared to the previous radiograph, the patient has been extubated and the nasogastric tube was removed.  The tip of the endotracheal tube projects 2.6 cm above the carina.  No other changes as compared to the previous radiograph.  No pneumonia, no pulmonary edema.  No pleural effusions.  Borderline size of the cardiac silhouette.']",
+      "rouge1": 0.22500000000000003,
+      "rouge2": 0.05063291139240506,
+      "rougeL": 0.125,
+      "bleu": 0.0
+    }
+  ]
+}
